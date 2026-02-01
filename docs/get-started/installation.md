@@ -183,7 +183,7 @@ To process to set up your machine for .NET MAUI development on Android with Visu
 
 To download and install the Java SDK, and configure Visual Studio Code to use it:
 
-1. Download and install [Microsoft OpenJDK 17](/java/openjdk/download). For information about installing the OpenJDK, see [Install the Microsoft Build of OpenJDK](/java/openjdk/install).
+1. Download and install [Microsoft OpenJDK 21](/java/openjdk/download). For information about installing the OpenJDK, see [Install the Microsoft Build of OpenJDK](/java/openjdk/install).
 
     Alternatively, rather than manually downloading and installing the Java SDK, you can use the `InstallAndroidDependencies` build target to install the Java SDK (and the Android SDK). For more information, see [Using the InstallAndroidDependencies target](#using-the-installandroiddependencies-target).
 
